@@ -1,0 +1,7 @@
+# Build artifacts & local runtime files
+*.exe
+*.ico
+*.pdb
+*.config.json
+*.log
+.write_test_*
